@@ -1,0 +1,11 @@
+Petición en 3 Clics: 
+
+1. Un usuario registra una nueva petición en la plataforma.
+
+2. El sistema guarda la información correctamente.
+
+3. La petición queda disponible para recibir apoyos.
+
+4. Cada apoyo aumenta el contador de la causa.
+
+5. Al finalizar, se genera un PDF con la información de la petición.

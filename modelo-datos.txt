@@ -1,0 +1,27 @@
+
+Entidad: Usuario
+
+Campos principales:
+
+id
+nombre
+correo
+contraseña
+fecha_registro
+
+¿Para qué sirve?
+Permite almacenar la información de las personas que usan la plataforma y acceder a sus funciones.
+
+Entidad: Reporte
+
+Campos principales:
+
+id
+usuario_id
+titulo
+descripcion
+fecha
+estado
+
+¿Para qué sirve?
+Permite registrar los reportes creados por los usuarios y hacer seguimiento a cada uno.

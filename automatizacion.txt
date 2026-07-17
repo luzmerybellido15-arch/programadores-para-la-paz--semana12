@@ -1,0 +1,6 @@
+Evento: Un reporte cambia de estado a "revisado".
+
+Mensaje: "El reporte fue revisado y tiene una nueva actualización."
+
+Información que no debe enviarse: Contraseñas, documentos de identidad, direcciones, 
+teléfonos ni otros datos personales de los usuarios.
